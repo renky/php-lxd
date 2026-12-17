@@ -22,7 +22,8 @@ Via Composer
 $ composer require dhope0000/lxd
 ```
 
-For usage of this library any httpclient library is needed. If you don't already use one in your project, please install one in advance.
+This library requires an HTTPlug HTTP client and PSR-17 request, URI and stream factories.
+If your project doesn't already provide them, the Guzzle 7 adapter and its Guzzle PSR-7 dependency provide both:
 
 ``` bash
 $ composer require php-http/guzzle7-adapter
